@@ -82,13 +82,13 @@ This will stop /u/GoldFact from replying/commenting towards your gilded comment 
 =
 ###Acknowledging /u/GoldFact:
 
-If you accidentally ignored or changed your mind on ignoring /u/GoldFact, then you may reestablish contact with him by using this command via [[message](https://www.reddit.com/message/compose/?to=/u/GoldFact&subject=Obey-/u/GoldFact.&message=obey-/u/goldfact)] or comment:
+If you accidentally ignored or changed your mind on ignoring /u/GoldFact, then you may reestablish contact with him by using this command via [message](https://www.reddit.com/message/compose/?to=/u/GoldFact&subject=Obey-/u/GoldFact.&message=obey-/u/goldfact) or comment:
 
 >obey-/u/GoldFact
 
 #Thanks for Reading!
 
-If you would like to test /u/GoldFact, then head over to this [[thread](https://www.reddit.com/r/Saroekin_redditBots/comments/339ez3/bot_testing/)].
+If you would like to test /u/GoldFact, then head over to this [thread](https://www.reddit.com/r/Saroekin_redditBots/comments/339ez3/bot_testing/).
 
 Source code:
 

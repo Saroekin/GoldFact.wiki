@@ -88,8 +88,6 @@ If you accidentally ignored or changed your mind on ignoring /u/GoldFact, then y
 
 #Thanks for Reading!
 
-If you would like to test /u/GoldFact, then head over to this [thread](https://www.reddit.com/r/Saroekin_redditBots/comments/339ez3/bot_testing/).
-
 Source code:
 
 >https://github.com/Saroekin/GoldFact/blob/master/GoldFact.py

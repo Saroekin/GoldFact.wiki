@@ -73,7 +73,7 @@ His message will have the same format as follows:
 =
 ###Ignoring /u/GoldFact:
 
-If would like /u/GoldFact to not respond to at all (even if you mention his name), then you may [[message](https://www.reddit.com/message/compose/?to=/u/GoldFact&subject=Ignore-/u/GoldFact.&message=ignore-/u/goldfact)] or comment:
+If would like /u/GoldFact to not respond to at all (even if you mention his name), then you may [message](https://www.reddit.com/message/compose/?to=/u/GoldFact&subject=Ignore-/u/GoldFact.&message=ignore-/u/goldfact) or comment:
 
 >ignore-/u/GoldFact 
 

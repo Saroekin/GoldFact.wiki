@@ -92,4 +92,4 @@ If you would like to test /u/GoldFact, then head over to this [thread](https://w
 
 Source code:
 
->https://github.com/Saroekin/editedPosts/blob/master/GoldFact.py
+>https://github.com/Saroekin/GoldFact/blob/master/GoldFact.py
